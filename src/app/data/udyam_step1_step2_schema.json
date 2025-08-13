@@ -1,0 +1,53 @@
+{
+  "source": "https://udyamregistration.gov.in/UdyamRegistration.aspx",
+  "scrapedAt": "2025-08-13T06:09:30.303Z",
+  "fields": [
+    {
+      "step": "step-1",
+      "tag": "input",
+      "id": "ctl00_ContentPlaceHolder1_txtadharno",
+      "name": "ctl00$ContentPlaceHolder1$txtadharno",
+      "type": "text",
+      "label": "1. Aadhaar Number/ आधार संख्या",
+      "placeholder": "Your Aadhaar No",
+      "required": false,
+      "maxlength": 12,
+      "pattern": "^\\d{12}$",
+      "minlength": 12
+    },
+    {
+      "step": "",
+      "tag": "input",
+      "id": "ctl00_ContentPlaceHolder1_txtownername",
+      "name": "ctl00$ContentPlaceHolder1$txtownername",
+      "type": "text",
+      "label": "2. Name of Entrepreneur / उद्यमी का नाम",
+      "placeholder": "Name as per Aadhaar",
+      "required": false,
+      "maxlength": 100,
+      "pattern": ""
+    },
+    {
+      "step": "",
+      "tag": "input",
+      "id": "ctl00_ContentPlaceHolder1_chkDecarationA",
+      "name": "ctl00$ContentPlaceHolder1$chkDecarationA",
+      "type": "checkbox",
+      "label": "",
+      "placeholder": "",
+      "required": false,
+      "pattern": ""
+    },
+    {
+      "step": "",
+      "tag": "input",
+      "id": "checkbox",
+      "name": "",
+      "type": "checkbox",
+      "label": "",
+      "placeholder": "",
+      "required": false,
+      "pattern": ""
+    }
+  ]
+}
